@@ -174,5 +174,7 @@
   "26.4.1-rc-3_client": "https://piston-data.mojang.com/v1/objects/300598fc2de7bc7979a4eb58e0b58d546ef1e755/client.jar",
   "26.4.1-rc-3_server": "https://piston-data.mojang.com/v1/objects/ba9564c1d7e6599a534629a2c853dd07d1235bcb/server.jar",
   "26.4.1-rc-4_client": "https://piston-data.mojang.com/v1/objects/13bc3d16faa41e4a3447116f1c1f536b22a538b9/client.jar",
-  "26.4.1-rc-4_server": "https://piston-data.mojang.com/v1/objects/a578f59b371ed00ae01fb0e32b64928e2339b673/server.jar"
+  "26.4.1-rc-4_server": "https://piston-data.mojang.com/v1/objects/a578f59b371ed00ae01fb0e32b64928e2339b673/server.jar",
+  "26.4.1_client": "https://piston-data.mojang.com/v1/objects/c51ee711a01fe08367403248f57ab6be85b372ac/client.jar",
+  "26.4.1_server": "https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar"
 }
